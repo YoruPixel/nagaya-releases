@@ -75,7 +75,7 @@ main() {
 Next:
   nagaya setup     .test names and HTTPS (optional; asks first)
   nagaya init      in your project's folder
-Updating: run this again, then: nagaya daemon stop
+Updating: nagaya self update, then: nagaya daemon stop
 Removing: nagaya uninstall, then delete $lib and $bin/nagaya
 EOF
 }
